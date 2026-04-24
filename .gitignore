@@ -1,0 +1,13 @@
+# Data files (too large)
+data/raw/
+*.db
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+revenue-engine-env/
+
+# System
+.DS_Store
+Thumbs.db
